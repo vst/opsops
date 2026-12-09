@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.11](https://github.com/vst/opsops/compare/v0.0.10...v0.0.11) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** upgrade nixpkgs to v26.11 ([bf623fe](https://github.com/vst/opsops/commit/bf623fe985bfbf5fa3029222c9886fedf717d601))
+
 ## [0.0.10](https://github.com/vst/opsops/compare/v0.0.9...v0.0.10) (2026-11-14)
 
 
